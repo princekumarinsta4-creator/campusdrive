@@ -35,6 +35,15 @@ async function seed() {
     avatarColor: '#0D9488',
   });
 
+  // Dedicated Evaluator Account (Admin access for project review)
+  await User.create({
+    name: 'Project Evaluator',
+    email: 'evaluator@campusdrive.edu',
+    password: 'Eval@2026',
+    role: 'admin',
+    avatarColor: '#4F46E5',
+  });
+
   // Companies / Recruiters
   const recruiterData = [
     {
@@ -485,6 +494,7 @@ async function seed() {
   console.log('✅ CampusDrive demo data seeded successfully!');
   console.log('Demo Accounts:');
   console.log('  Admin:     admin@campusdrive.edu       / Admin@1234');
+  console.log('  Evaluator: evaluator@campusdrive.edu   / Eval@2026');
   console.log('  Student:   aarav.sharma@campusdrive.edu / Student@1234');
   console.log('  Recruiter: recruiter@novatech.com       / Recruiter@1234');
 
